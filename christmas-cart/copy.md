@@ -15,7 +15,7 @@ Started enrolling, left before choosing a course level.
 - Hero headline: Your French course is waiting.
 - Lead: Bonjour {{first_name}}, you started enrolling in a live French course. Your details are saved.
 - Body: Finish this December with code XMASINPARIS. Your first month is $79 instead of $179, and you could win a flight to Paris.
-- Button: Finish My Enrollment
+- Button: Finish Enrolling Online
 - Hero image: images/fa-xmas-a1-1_banner_1200x700.jpg
 
 
@@ -27,7 +27,7 @@ Started enrolling, left before choosing a course level.
 - Hero headline: Learn French live, from France.
 - Lead: This is a real class, {{first_name}}. A native teacher, live from France, and a small group that speaks from lesson one.
 - Body: 20 live lessons of 85 minutes, one a week. Start this December for $79 with code XMASINPARIS.
-- Button: Choose My Course Level
+- Button: Enroll Online
 - Hero image: images/fa-xmas-a1-2_banner_1200x700.jpg
 
 
@@ -39,7 +39,7 @@ Started enrolling, left before choosing a course level.
 - Hero headline: Your first month for $79.
 - Lead: Bonjour {{first_name}}, the Christmas offer on your French course ends on December 25.
 - Body: Enroll with code XMASINPARIS and your first month is 55% off. You could also win a flight to Paris.
-- Button: Enroll for $79
+- Button: Enroll Online for $79
 - Hero image: images/fa-xmas-a1-3_banner_1200x700.jpg
 
 
@@ -55,7 +55,7 @@ Chose a course level, left before the payment screen.
 - Hero headline: Your level is chosen. One step left.
 - Lead: Bonjour {{first_name}}, you picked your French course level. We saved it for you.
 - Body: Complete your enrollment with code XMASINPARIS. You pay $79 today, 55% off your first month.
-- Button: Complete My Enrollment
+- Button: Finish Enrolling Online
 - Hero image: images/fa-xmas-a2-1_banner_1200x700.jpg
 
 
@@ -67,7 +67,7 @@ Chose a course level, left before the payment screen.
 - Hero headline: Twenty live lessons. One small group.
 - Lead: Here is what you enroll in, {{first_name}}, at the level you chose.
 - Body: A certified native teacher, live from France. A group of 10 to 12. Every lesson recorded. A CEFR certificate by Acadomia at the end.
-- Button: Complete My Enrollment
+- Button: Enroll Online
 - Hero image: images/fa-xmas-a2-2_banner_1200x700.jpg
 
 
@@ -79,7 +79,7 @@ Chose a course level, left before the payment screen.
 - Hero headline: Start French. You could fly to Paris.
 - Lead: Bonjour {{first_name}}, your level is still saved, and December brings one more reason to finish.
 - Body: Enroll with code XMASINPARIS before December 25. You get 55% off your first month and an automatic entry to win a flight to Paris.
-- Button: Enroll and Enter
+- Button: Enroll Online and Enter
 - Hero image: images/fa-xmas-a2-3_banner_1200x700.jpg
 
 
