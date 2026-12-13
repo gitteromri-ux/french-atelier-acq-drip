@@ -9,7 +9,7 @@ Started enrolling, left before choosing a course level.
 
 ### FA-XA1.1 Course Waiting
 - Send: 1 hour after abandonment
-- Subject: Your French course is one step away, {{first_name}}
+- Subject: Your French course is waiting, {{first_name}}
 - Preheader: Finish enrolling this December and your first month is $79.
 - Hero eyebrow: Christmas at French Atelier
 - Hero headline: Your French course is waiting.
@@ -38,7 +38,7 @@ Started enrolling, left before choosing a course level.
 - Hero eyebrow: Ends December 25
 - Hero headline: Your first month for $79.
 - Lead: Bonjour {{first_name}}, the Christmas offer on your French course ends on December 25.
-- Body: Enroll with code XMASINPARIS and your first month is 55% off. Every December student could win a flight to Paris.
+- Body: Enroll with code XMASINPARIS and your first month is 55% off. You could also win a flight to Paris.
 - Button: Enroll for $79
 - Hero image: images/fa-xmas-a1-3_banner_1200x700.jpg
 
@@ -74,9 +74,9 @@ Chose a course level, left before the payment screen.
 ### FA-XA2.3 Paris
 - Send: 48 hours after abandonment
 - Subject: Enroll in December. You could fly to Paris.
-- Preheader: Every December student is entered. Your level is still saved.
+- Preheader: Enroll with code XMASINPARIS to enter. Your level is still saved.
 - Hero eyebrow: Christmas in Paris
-- Hero headline: Start French. Win a flight to Paris.
+- Hero headline: Start French. You could fly to Paris.
 - Lead: Bonjour {{first_name}}, your level is still saved, and December brings one more reason to finish.
 - Body: Enroll with code XMASINPARIS before December 25. You get 55% off your first month and an automatic entry to win a flight to Paris.
 - Button: Enroll and Enter
@@ -113,10 +113,10 @@ Reached payment and did not pay. The warmest segment.
 
 ### FA-XA3.3 Last Reminder
 - Send: 48 hours after abandonment
-- Subject: $79 and a flight to Paris, until December 25
-- Preheader: Your enrollment is one payment from done.
+- Subject: $79 and a chance to fly to Paris, until December 25
+- Preheader: Your enrollment is one payment away.
 - Hero eyebrow: Ends December 25
-- Hero headline: Paris is one payment away.
+- Hero headline: Your French course is one payment away.
 - Lead: Bonjour {{first_name}}, this is our last reminder about your saved enrollment.
 - Body: Pay $79 today with code XMASINPARIS. You start your French course and you are entered to win a flight to Paris.
 - Button: Complete My Payment
