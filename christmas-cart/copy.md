@@ -1,20 +1,23 @@
 # French Atelier · Christmas enroll-online email series · copy
 
-Offer: $79 first month (55% off $179), then 4 × $179, $795 total. Code XMASINPARIS. 14-day money-back guarantee. December enrollments could win a flight to Paris. Ends December 25.
+Offer: $79 first month (55% off $179), then 4 × $179, $795 total. Code XmasParis. 14-day money-back guarantee. December enrollments could win a flight to Paris. Ends December 25.
 
 
 ## FA_Xmas_Leads_Not_Enrolled (Christmas offer · Leads not enrolled)
 French Atelier email leads who have not enrolled in a course. Fixed send dates, December 16 to 24. New tag to create.
 
+- Trigger: Has the lead tag and has not enrolled. Sent on fixed dates.
+- Call to action: Enroll online with the code.
+
 
 ### FA-XL1 Christmas Offer
 - Send: December 16
 - Subject: Start French this Christmas for $79
-- Preheader: 55% off your first month with code XMASINPARIS.
-- Hero eyebrow: Christmas at French Atelier
-- Hero headline: Start French this Christmas.
+- Preheader: 55% off your first month with code XmasParis.
+- Hero eyebrow: Christmas offer · Enroll online
+- Hero headline: Start your French course for $79.
 - Lead: Bonjour {{first_name}}, our Christmas offer is open. Enroll online in a live French course, taught from France.
-- Body: With code XMASINPARIS your first month is $79 instead of $179. Enroll in December and you could win a flight to Paris.
+- Body: With code XmasParis your first month is $79 instead of $179. Enroll in December and you could win a flight to Paris.
 - Button: Enroll Online for $79 -> {{checkout_url}}
 - Hero image: images/fa-xmas-l1_banner_1200x700.jpg
 
@@ -24,9 +27,9 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 - Subject: 20 live French lessons, taught from France
 - Preheader: A native teacher, a small group, one lesson a week.
 - Hero eyebrow: The French Atelier course
-- Hero headline: Twenty lessons. Live from France.
+- Hero headline: 20 live French lessons, from France.
 - Lead: This is a live class, {{first_name}}, not an app. You speak French with a native teacher from lesson one.
-- Body: 20 live lessons of 85 minutes, one a week, in a group of 10 to 12. Start for $79 with code XMASINPARIS.
+- Body: 20 live lessons of 85 minutes, one a week, in a group of 10 to 12. Start for $79 with code XmasParis.
 - Button: Enroll Online -> {{checkout_url}}
 - Hero image: images/fa-xmas-l2_banner_1200x700.jpg
 
@@ -36,9 +39,9 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 - Subject: Meet your French teachers
 - Preheader: Certified native teachers, live from France.
 - Hero eyebrow: Your teachers
-- Hero headline: Taught by native teachers.
+- Hero headline: Meet your French teachers.
 - Lead: Meet Caitlin, Charline and Philippe, {{first_name}}. Three of the certified native teachers at French Atelier.
-- Body: Every class is live from France, in a group of 10 to 12. Your first month is $79 with code XMASINPARIS.
+- Body: Every class is live from France, in a group of 10 to 12. Your first month is $79 with code XmasParis.
 - Button: Enroll Online -> {{checkout_url}}
 - Hero image: images/fa-xmas-l3_banner_1200x700.jpg
 
@@ -46,11 +49,11 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 ### FA-XL4 Paris Flight
 - Send: December 19
 - Subject: Enroll in December. You could win a flight to Paris.
-- Preheader: Use code XMASINPARIS at checkout and you are entered automatically.
+- Preheader: Use code XmasParis at checkout and you are entered automatically.
 - Hero eyebrow: Christmas in Paris
-- Hero headline: You could fly to Paris.
+- Hero headline: Enroll in December. You could fly to Paris.
 - Lead: Bonjour {{first_name}}, every student who enrolls in December with our Christmas code is entered to win a flight to Paris.
-- Body: Enroll online with code XMASINPARIS. Your first month is $79 instead of $179, and your entry is automatic.
+- Body: Enroll online with code XmasParis. Your first month is $79 instead of $179, and your entry is automatic.
 - Button: Enroll Online and Enter -> {{checkout_url}}
 - Hero image: images/fa-xmas-l4_banner_1200x700.jpg
 
@@ -62,7 +65,7 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 - Hero eyebrow: 14-day money-back guarantee
 - Hero headline: Try your French course for 14 days.
 - Lead: Take your first live classes, {{first_name}}. If the course is not for you, we refund you in full within 14 days.
-- Body: Your first month is $79 with code XMASINPARIS. Then 4 monthly payments of $179.
+- Body: Your first month is $79 with code XmasParis. Then 4 monthly payments of $179.
 - Button: Enroll Online -> {{checkout_url}}
 - Hero image: images/fa-xmas-l5_banner_1200x700.jpg
 
@@ -72,9 +75,9 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 - Subject: Never studied French? Start here.
 - Preheader: Four course levels, from your first words to intermediate.
 - Hero eyebrow: Your level
-- Hero headline: New to French? Start here.
+- Hero headline: New to French? Start from zero.
 - Lead: You do not need any French to begin, {{first_name}}. FA Foundation starts from zero.
-- Body: Choose your level when you enroll online. A placement call confirms it before your first class. First month $79 with code XMASINPARIS.
+- Body: Choose your level when you enroll online. A placement call confirms it before your first class. First month $79 with code XmasParis.
 - Button: Choose My Level -> {{checkout_url}}
 - Hero image: images/fa-xmas-l6_banner_1200x700.jpg
 
@@ -82,11 +85,11 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 ### FA-XL7 Offer Ends
 - Send: December 23
 - Subject: Your $79 first month ends December 25
-- Preheader: Code XMASINPARIS. Enroll online before the offer closes.
+- Preheader: Code XmasParis. Enroll online before the offer closes.
 - Hero eyebrow: Ends December 25
-- Hero headline: $79 ends December 25.
+- Hero headline: Enroll by December 25 for $79.
 - Lead: Bonjour {{first_name}}, the Christmas offer on French Atelier courses closes on December 25.
-- Body: Until then, code XMASINPARIS gives you 55% off your first month and an entry to win a flight to Paris.
+- Body: Until then, code XmasParis gives you 55% off your first month and an entry to win a flight to Paris.
 - Button: Enroll Online for $79 -> {{checkout_url}}
 - Hero image: images/fa-xmas-l7_banner_1200x700.jpg
 
@@ -96,9 +99,9 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 - Subject: Last call: start French for $79
 - Preheader: The Christmas offer ends December 25.
 - Hero eyebrow: Last call
-- Hero headline: Last call for your $79 first month.
+- Hero headline: Last call: start French for $79.
 - Lead: {{first_name}}, this is our last email about the Christmas offer. It ends December 25.
-- Body: Enroll online with code XMASINPARIS: 20 live lessons with a native teacher, $79 for your first month, and you could win a flight to Paris.
+- Body: Enroll online with code XmasParis: 20 live lessons with a native teacher, $79 for your first month, and you could win a flight to Paris.
 - Button: Enroll Online for $79 -> {{checkout_url}}
 - Hero image: images/fa-xmas-l8_banner_1200x700.jpg
 
@@ -106,15 +109,18 @@ French Atelier email leads who have not enrolled in a course. Fixed send dates, 
 ## FA_Abandoned_Cart_Name_Details (Screen 1 · Name details)
 Started enrolling, left before choosing a course level.
 
+- Trigger: Tag is added when the contact submits name details on screen 1. Send if there is no payment after 1 hour.
+- Call to action: Return to checkout and finish enrolling.
+
 
 ### FA-XA1.1 Course Waiting
 - Send: 1 hour after abandonment
-- Subject: Your French course is waiting, {{first_name}}
+- Subject: Finish enrolling in your French course, {{first_name}}
 - Preheader: Finish enrolling this December and your first month is $79.
 - Hero eyebrow: Christmas at French Atelier
-- Hero headline: Your French course is waiting.
+- Hero headline: Finish enrolling in your French course.
 - Lead: Bonjour {{first_name}}, you started enrolling in a live French course. Your details are saved.
-- Body: Finish this December with code XMASINPARIS. Your first month is $79 instead of $179, and you could win a flight to Paris.
+- Body: Finish this December with code XmasParis. Your first month is $79 instead of $179, and you could win a flight to Paris.
 - Button: Finish Enrolling Online -> {{checkout_url}}
 - Hero image: images/fa-xmas-a1-1_banner_1200x700.jpg
 
@@ -124,9 +130,9 @@ Started enrolling, left before choosing a course level.
 - Subject: Inside your live French Atelier class
 - Preheader: 20 live lessons with a native teacher, in a small group.
 - Hero eyebrow: The French Atelier course
-- Hero headline: Learn French live, from France.
+- Hero headline: Learn French live. Finish enrolling.
 - Lead: This is a real class, {{first_name}}. A native teacher, live from France, and a small group that speaks from lesson one.
-- Body: 20 live lessons of 85 minutes, one a week. Start this December for $79 with code XMASINPARIS.
+- Body: 20 live lessons of 85 minutes, one a week. Start this December for $79 with code XmasParis.
 - Button: Enroll Online -> {{checkout_url}}
 - Hero image: images/fa-xmas-a1-2_banner_1200x700.jpg
 
@@ -136,9 +142,9 @@ Started enrolling, left before choosing a course level.
 - Subject: Finish enrolling before December 25 for $79
 - Preheader: $79 instead of $179, and a chance to fly to Paris.
 - Hero eyebrow: Ends December 25
-- Hero headline: Your first month for $79.
+- Hero headline: Finish enrolling by December 25 for $79.
 - Lead: Bonjour {{first_name}}, the Christmas offer on your French course ends on December 25.
-- Body: Enroll with code XMASINPARIS and your first month is 55% off. You could also win a flight to Paris.
+- Body: Enroll with code XmasParis and your first month is 55% off. You could also win a flight to Paris.
 - Button: Enroll Online for $79 -> {{checkout_url}}
 - Hero image: images/fa-xmas-a1-3_banner_1200x700.jpg
 
@@ -146,15 +152,18 @@ Started enrolling, left before choosing a course level.
 ## FA_Abandoned_Cart_Course_Details (Screen 2 · Course details)
 Chose a course level, left before the payment screen.
 
+- Trigger: Tag is added when the contact confirms the course level on screen 2. Send if there is no payment after 45 minutes.
+- Call to action: Return to checkout and complete the enrollment.
+
 
 ### FA-XA2.1 Level Saved
 - Send: 45 minutes after abandonment
 - Subject: {{first_name}}, your course level is saved
 - Preheader: One step left: payment. Your first month is $79.
 - Hero eyebrow: Your enrollment
-- Hero headline: Your level is chosen. One step left.
+- Hero headline: Your level is saved. Complete your enrollment.
 - Lead: Bonjour {{first_name}}, you picked your French course level. We saved it for you.
-- Body: Complete your enrollment with code XMASINPARIS. You pay $79 today, 55% off your first month.
+- Body: Complete your enrollment with code XmasParis. You pay $79 today, 55% off your first month.
 - Button: Finish Enrolling Online -> {{checkout_url}}
 - Hero image: images/fa-xmas-a2-1_banner_1200x700.jpg
 
@@ -164,7 +173,7 @@ Chose a course level, left before the payment screen.
 - Subject: What your French course includes
 - Preheader: 20 live lessons, a native teacher, a certificate by Acadomia.
 - Hero eyebrow: Inside your course
-- Hero headline: Twenty live lessons. One small group.
+- Hero headline: Enroll in 20 live lessons at your level.
 - Lead: Here is what you enroll in, {{first_name}}, at the level you chose.
 - Body: A certified native teacher, live from France. A group of 10 to 12. Every lesson recorded. A CEFR certificate by Acadomia at the end.
 - Button: Enroll Online -> {{checkout_url}}
@@ -174,11 +183,11 @@ Chose a course level, left before the payment screen.
 ### FA-XA2.3 Paris
 - Send: 48 hours after abandonment
 - Subject: Your level is saved, and you could fly to Paris
-- Preheader: Enroll with code XMASINPARIS to enter. Your level is still saved.
+- Preheader: Enroll with code XmasParis to enter. Your level is still saved.
 - Hero eyebrow: Christmas in Paris
-- Hero headline: Start French. You could fly to Paris.
+- Hero headline: Complete your enrollment. You could fly to Paris.
 - Lead: Bonjour {{first_name}}, your level is still saved, and December brings one more reason to finish.
-- Body: Enroll with code XMASINPARIS before December 25. You get 55% off your first month and an automatic entry to win a flight to Paris.
+- Body: Enroll with code XmasParis before December 25. You get 55% off your first month and an automatic entry to win a flight to Paris.
 - Button: Enroll Online and Enter -> {{checkout_url}}
 - Hero image: images/fa-xmas-a2-3_banner_1200x700.jpg
 
@@ -186,45 +195,51 @@ Chose a course level, left before the payment screen.
 ## FA_Abandoned_Cart_No_Payment (Screen 3 · Payment)
 Reached payment and did not pay. The warmest segment.
 
+- Trigger: Tag is added on the payment screen. Send if there is no payment after 30 minutes.
+- Call to action: Complete the payment.
+
 
 ### FA-XA3.1 Payment Left
 - Send: 30 minutes after abandonment
-- Subject: Your enrollment is saved, {{first_name}}
+- Subject: {{first_name}}, complete your payment to start French
 - Preheader: Only payment is left. $79 today with your Christmas code.
 - Hero eyebrow: Almost enrolled
-- Hero headline: Only payment is left.
+- Hero headline: Complete your payment. $79 today.
 - Lead: Bonjour {{first_name}}, your French course and your level are saved. Payment is the last step.
-- Body: It takes under a minute. With code XMASINPARIS you pay $79 today instead of $179.
+- Body: It takes under a minute. With code XmasParis you pay $79 today instead of $179.
 - Button: Complete My Payment -> {{checkout_url}}
 - Hero image: images/fa-xmas-a3-1_banner_1200x700.jpg
 
 
 ### FA-XA3.2 Guarantee
 - Send: 24 hours after abandonment
-- Subject: Try your French course for 14 days
+- Subject: Complete your payment with a 14-day guarantee
 - Preheader: Not for you? A full refund within 14 days.
 - Hero eyebrow: 14-day money-back guarantee
-- Hero headline: Start with no risk.
+- Hero headline: Complete your payment. 14-day guarantee.
 - Lead: Take your first classes, {{first_name}}. If the course is not for you, we refund you in full within 14 days.
-- Body: Your first month is $79 with code XMASINPARIS. Your place at your chosen level is still saved.
+- Body: Your first month is $79 with code XmasParis. Your place at your chosen level is still saved.
 - Button: Complete My Payment -> {{checkout_url}}
 - Hero image: images/fa-xmas-a3-2_banner_1200x700.jpg
 
 
 ### FA-XA3.3 Last Reminder
 - Send: 48 hours after abandonment
-- Subject: $79 and a chance to fly to Paris, until December 25
-- Preheader: Your enrollment is one payment away.
+- Subject: Last reminder: complete your payment by December 25
+- Preheader: $79 today with code XmasParis, and you could fly to Paris.
 - Hero eyebrow: Ends December 25
-- Hero headline: Your French course is one payment away.
+- Hero headline: Last reminder: complete your payment.
 - Lead: Bonjour {{first_name}}, this is our last reminder about your saved enrollment.
-- Body: Pay $79 today with code XMASINPARIS. You start your French course and you are entered to win a flight to Paris.
+- Body: Pay $79 today with code XmasParis. You start your French course and you are entered to win a flight to Paris.
 - Button: Complete My Payment -> {{checkout_url}}
 - Hero image: images/fa-xmas-a3-3_banner_1200x700.jpg
 
 
 ## FA_Xmas_Enrolled_Online (After enrollment · New online students)
 Paid online in December with the Christmas code. New tag to create.
+
+- Trigger: Payment received online in December with the Christmas code.
+- Call to action: No selling. Open the student space, confirm the Paris entry.
 
 
 ### FA-XB1 Welcome
@@ -242,9 +257,9 @@ Paid online in December with the Christmas code. New tag to create.
 ### FA-XB2 Paris Entry
 - Send: 1 day after payment
 - Subject: You are entered to win a flight to Paris
-- Preheader: You enrolled in December with code XMASINPARIS. Nothing more to do.
+- Preheader: You enrolled in December with code XmasParis. Nothing more to do.
 - Hero eyebrow: Christmas in Paris
-- Hero headline: You are in the Paris giveaway.
+- Hero headline: You are in the Paris flight giveaway.
 - Lead: {{first_name}}, you enrolled in December with our Christmas code. You are entered to win a flight to Paris.
 - Body: There is nothing more to do. We will contact the winner directly.
 - Button: Read the Giveaway Terms -> {{giveaway_terms_url}}
@@ -256,7 +271,7 @@ Paid online in December with the Christmas code. New tag to create.
 - Subject: Meet Julien, your French tutor between classes
 - Preheader: Practice with Julien, your AI tutor, 24/7. Every lesson is recorded.
 - Hero eyebrow: Between your classes
-- Hero headline: Practice any time with Julien.
+- Hero headline: Practice French with Julien, 24/7.
 - Lead: Between live classes, {{first_name}}, you practice with Julien, your AI French tutor. He is available 24/7.
 - Body: Every live lesson is recorded, so you can watch it again whenever you like.
 - Button: Open My Student Space -> {{student_space_url}}
@@ -266,13 +281,16 @@ Paid online in December with the Christmas code. New tag to create.
 ## FA_Enrolled_December_No_Code (Paris giveaway · December students without the code)
 Enrolled in December without the code. They enter by sending their details. New tag to create.
 
+- Trigger: Enrolled in December, no Christmas code on the order.
+- Call to action: Send the Paris giveaway entry form.
+
 
 ### FA-XG1 Enter Paris
 - Send: December 16
 - Subject: You enrolled in December. You could win a flight to Paris.
 - Preheader: Send us four details to enter. It takes a minute.
 - Hero eyebrow: Christmas in Paris
-- Hero headline: Your French course could take you to Paris.
+- Hero headline: Enter the Paris flight giveaway.
 - Lead: Bonjour {{first_name}}, you enrolled in a French Atelier course this December, so you can enter our Paris giveaway.
 - Body: Send your name, email, phone and enrollment date on our Christmas page. It takes a minute.
 - Button: Enter the Paris Giveaway -> {{giveaway_entry_url}}
@@ -284,7 +302,7 @@ Enrolled in December without the code. They enter by sending their details. New 
 - Subject: {{first_name}}, have you entered to win a flight to Paris?
 - Preheader: December students at French Atelier can enter in a minute.
 - Hero eyebrow: Reminder
-- Hero headline: Have you entered the Paris giveaway?
+- Hero headline: Reminder: enter the Paris flight giveaway.
 - Lead: {{first_name}}, French Atelier students who enrolled in December could win a flight to Paris.
 - Body: To enter, send us your name, email, phone and enrollment date on our Christmas page.
 - Button: Enter the Paris Giveaway -> {{giveaway_entry_url}}

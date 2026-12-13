@@ -20,10 +20,10 @@
   .site-header img{width:230px;height:auto;display:inline-block}
   .hero{position:relative;overflow:hidden;background:var(--navy)}
   .hero-img{display:block;width:100%;height:auto}
-  .hero-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:0 44px 40px;background:linear-gradient(180deg,rgba(8,14,51,.05) 18%,rgba(8,14,51,.72) 58%,rgba(8,14,51,.96) 100%)}
-  .hero-text{color:var(--ivory);max-width:560px}
+  .hero-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:0 44px 40px;background:linear-gradient(180deg,rgba(8,14,51,0) 34%,rgba(8,14,51,.8) 68%,rgba(8,14,51,.97) 100%)}
+  .hero-text{color:var(--ivory);max-width:610px}
   .hero-eyebrow{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:12px}
-  .hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;line-height:1.04;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(8,14,51,.6)}
+  .hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;font-weight:600;line-height:1.06;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(8,14,51,.6)}
   .hero-title em{font-style:italic;font-weight:500;color:var(--gold-soft)}
   main{padding:48px 44px 56px}
   .lead{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;line-height:1.35;font-weight:500;color:var(--navy);margin-bottom:16px}
@@ -79,10 +79,11 @@
   .facts.names b{font-size:30px}
   @media (max-width:600px){
     .site-header img{width:190px}
-    .hero-overlay{padding:0 22px 22px;background:linear-gradient(180deg,rgba(8,14,51,.25) 0%,rgba(8,14,51,.8) 50%,rgba(8,14,51,.97) 100%)}
+    .hero-overlay{padding:0 22px 22px;background:linear-gradient(180deg,rgba(8,14,51,0) 30%,rgba(8,14,51,.84) 62%,rgba(8,14,51,.97) 100%)}
+    .hero-img{height:350px;object-fit:cover;object-position:var(--px,50%) 22%}
     .footer-links a{display:block;margin:4px 0}
     .footer-links span{display:none}
-    .hero-title{font-size:34px}
+    .hero-title{font-size:32px}
     .hero-eyebrow{font-size:11.5px;margin-bottom:8px}
     main{padding:34px 20px 44px}
     .lead{font-size:23px}
@@ -108,10 +109,10 @@
 <div class="wrap">
 <header class="site-header"><img src="../images/logo-white.png" alt="French Atelier by Acadomia" width="230" height="72" /></header>
 <section class="hero">
-  <img class="hero-img" src="../images/fa-xmas-a2-2_banner_1200x700.jpg" alt="Paris at Christmas" width="1200" height="700" />
+  <img class="hero-img" style="--px:50%" src="../images/fa-xmas-a2-2_banner_1200x700.jpg" alt="A live French Atelier class on Zoom" width="1200" height="700" />
   <div class="hero-overlay"><div class="hero-text">
     <div class="hero-eyebrow">Inside your course</div>
-    <h1 class="hero-title">Twenty live lessons. <em>One</em> small group.</h1>
+    <h1 class="hero-title">Enroll in <em>20 live lessons</em> at your level.</h1>
   </div></div>
 </section>
 <main>
@@ -129,7 +130,7 @@
   </section><section class="offer" aria-label="Christmas offer">
     <div class="offer-eyebrow">Christmas offer · French course</div>
     <div class="offer-price"><span class="now">$79</span><span class="was"><s>$179</s><b>55% off</b><i>your first month</i></span></div>
-    <div class="offer-code"><span>Your code</span><strong>XMASINPARIS</strong></div>
+    <div class="offer-code"><span>Your code</span><strong>XmasParis</strong></div>
     <ul class="offer-list">
       <li>Then 4 monthly payments of $179. $795 in total.</li>
       <li>14-day money-back guarantee.</li>
@@ -137,7 +138,7 @@
     </ul>
   </section>
   <div class="cta-wrap"><a class="cta" href="{{checkout_url}}">Enroll Online</a></div>
-  <p class="cta-meta">Enroll online in minutes. Enter code XMASINPARIS at checkout. Offer ends December 25.</p>
+  <p class="cta-meta">Enroll online in minutes. Enter code XmasParis at checkout. Offer ends December 25.</p>
   <div class="signoff"><em>À bientôt,</em><br/>The French Atelier team</div>
 </main>
 <footer class="site-footer">
