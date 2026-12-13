@@ -1,0 +1,33 @@
+Email: FA-XA1.2 The Course
+Segment: FA_Abandoned_Cart_Name_Details
+Trigger: Tag is added when the contact submits name details on screen 1. Send if there is no payment after 1 hour.
+Send: 24 hours after abandonment
+Subject Line: Inside your live French Atelier class
+Subject characters: 37
+Email Preview Line: 20 live lessons with a native teacher, in a small group.
+Preview characters: 56
+Header Eyebrow: The French Atelier course
+Header Text: Learn French live. Finish enrolling.
+Header characters: 36
+CTA Button: Enroll Online
+CTA characters: 13
+CTA URL: {{checkout_url}}
+Body word count: 38
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-a1-2_banner_1200x700.jpg
+
+This is a real class, {{first_name}}. A native teacher, live from France, and a small group that speaks from lesson one.
+
+20 live lessons of 85 minutes, one a week. Start this December for $79 with code XmasParis.
+
+Your Christmas offer
+Offer: $79 first month, 55% off $179
+Code: XmasParis
+Then: 4 monthly payments of $179, $795 in total
+Guarantee: 14-day money-back
+Ends: December 25
+
+Enroll online in minutes.
+
+À bientôt,
+The French Atelier team
+Code XmasParis gives 55% off your first month at checkout. Offer ends December 25.

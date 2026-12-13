@@ -1,0 +1,33 @@
+Email: FA-XL3 What You Learn
+Segment: FA_Xmas_Leads_Not_Enrolled
+Trigger: Has the lead tag and has not enrolled. Sent on fixed dates.
+Send: December 18
+Subject Line: Order, ask and pay in French
+Subject characters: 28
+Email Preview Line: What you learn in 20 live lessons of FA Foundation.
+Preview characters: 51
+Header Eyebrow: What you learn
+Header Text: Order, ask and pay in French.
+Header characters: 29
+CTA Button: Enroll Online
+CTA characters: 13
+CTA URL: {{checkout_url}}
+Body word count: 38
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-l3_banner_1200x700.jpg
+
+Every lesson is built on a real moment of life in France, {{first_name}}. A café, a market, a museum.
+
+In FA Foundation you learn to greet, order, ask for directions and pay. Start for $79 with code XmasParis.
+
+Your Christmas offer
+Offer: $79 first month, 55% off $179
+Code: XmasParis
+Then: 4 monthly payments of $179, $795 in total
+Guarantee: 14-day money-back
+Ends: December 25
+
+Enroll online in minutes.
+
+À bientôt,
+The French Atelier team
+Code XmasParis gives 55% off your first month at checkout. Offer ends December 25.

@@ -1,0 +1,33 @@
+Email: FA-XL2 The Course
+Segment: FA_Xmas_Leads_Not_Enrolled
+Trigger: Has the lead tag and has not enrolled. Sent on fixed dates.
+Send: December 17
+Subject Line: 20 live French lessons, taught from France
+Subject characters: 42
+Email Preview Line: A native teacher, a small group, one lesson a week.
+Preview characters: 51
+Header Eyebrow: The French Atelier course
+Header Text: 20 live French lessons, from France.
+Header characters: 36
+CTA Button: Enroll Online
+CTA characters: 13
+CTA URL: {{checkout_url}}
+Body word count: 41
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-l2_banner_1200x700.jpg
+
+This is a live class, {{first_name}}, not an app. You speak French with a native teacher from lesson one.
+
+20 live lessons of 85 minutes, one a week, in a group of 10 to 12. Start for $79 with code XmasParis.
+
+Your Christmas offer
+Offer: $79 first month, 55% off $179
+Code: XmasParis
+Then: 4 monthly payments of $179, $795 in total
+Guarantee: 14-day money-back
+Ends: December 25
+
+Enroll online in minutes.
+
+À bientôt,
+The French Atelier team
+Code XmasParis gives 55% off your first month at checkout. Offer ends December 25.

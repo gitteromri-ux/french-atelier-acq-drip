@@ -1,0 +1,32 @@
+Email: FA-XB3 Julien
+Segment: FA_Xmas_Enrolled_Online
+Trigger: Payment received online in December with the Christmas code.
+Send: 3 days after payment
+Subject Line: Meet Julien, your French tutor between classes
+Subject characters: 46
+Email Preview Line: Practice with Julien, your AI tutor, 24/7. Every lesson is recorded.
+Preview characters: 68
+Header Eyebrow: Between your classes
+Header Text: Practice French with Julien, 24/7.
+Header characters: 34
+CTA Button: Open My Student Space
+CTA characters: 21
+CTA URL: {{student_space_url}}
+Body word count: 30
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-b3_banner_1200x700.jpg
+
+Between live classes, {{first_name}}, you practice with Julien, your AI French tutor. He is available 24/7.
+
+Every live lesson is recorded, so you can watch it again whenever you like.
+
+Your French course
+Format: Live online, taught from France
+Lessons: 20 lessons of 85 minutes
+Group: 10 to 12 learners
+Between classes: Julien, your 24/7 AI tutor
+Certificate: CEFR certificate by Acadomia
+
+Live French classes, taught from France.
+
+À bientôt,
+The French Atelier team

@@ -1,0 +1,33 @@
+Email: FA-XA3.1 Payment Left
+Segment: FA_Abandoned_Cart_No_Payment
+Trigger: Tag is added on the payment screen. Send if there is no payment after 30 minutes.
+Send: 30 minutes after abandonment
+Subject Line: Complete your payment to start French
+Subject characters: 37
+Email Preview Line: Only payment is left. $79 today with your Christmas code.
+Preview characters: 57
+Header Eyebrow: Almost enrolled
+Header Text: Complete your payment. $79 today.
+Header characters: 33
+CTA Button: Complete My Payment
+CTA characters: 19
+CTA URL: {{checkout_url}}
+Body word count: 30
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-a3-1_banner_1200x700.jpg
+
+Bonjour {{first_name}}, your French course and your level are saved. Payment is the last step.
+
+It takes under a minute. With code XmasParis you pay $79 today instead of $179.
+
+Your Christmas offer
+Offer: $79 first month, 55% off $179
+Code: XmasParis
+Then: 4 monthly payments of $179, $795 in total
+Guarantee: 14-day money-back
+Ends: December 25
+
+Enroll online in minutes.
+
+À bientôt,
+The French Atelier team
+Code XmasParis gives 55% off your first month at checkout. Offer ends December 25.

@@ -1,0 +1,32 @@
+Email: FA-XB2 Paris Entry
+Segment: FA_Xmas_Enrolled_Online
+Trigger: Payment received online in December with the Christmas code.
+Send: 1 day after payment
+Subject Line: You are entered to win a flight to Paris
+Subject characters: 40
+Email Preview Line: You enrolled in December with code XmasParis. Nothing more to do.
+Preview characters: 65
+Header Eyebrow: Christmas in Paris
+Header Text: You are in the Paris flight giveaway.
+Header characters: 37
+CTA Button: Read the Giveaway Terms
+CTA characters: 23
+CTA URL: {{giveaway_terms_url}}
+Body word count: 30
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-b2_banner_1200x700.jpg
+
+{{first_name}}, you enrolled in December with our Christmas code. You are entered to win a flight to Paris.
+
+There is nothing more to do. We will contact the winner directly.
+
+Your Paris giveaway entry
+Prize: A flight to Paris
+Your entry: Automatic
+Code used: XmasParis
+Enrolled: December
+Winner: Contacted directly
+
+Live French classes, taught from France.
+
+À bientôt,
+The French Atelier team

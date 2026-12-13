@@ -1,0 +1,991 @@
+[
+ {
+  "id": "l1",
+  "k": "l",
+  "name": "FA-XL1 Start French",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 16",
+  "subject": "Start French this Christmas for $79",
+  "pre": "20 live lessons with a native teacher. 55% off your first month.",
+  "preview": "20 live lessons with a native teacher. 55% off your first month.",
+  "eyebrow": "French course · Enroll online",
+  "title": "Start your French course for $79.",
+  "headline": "Start your French course for $79.",
+  "lead": "Bonjour {{first_name}}, learn French live with a native teacher, in a small group, taught from France.",
+  "body": "Enroll online with code XmasParis. Your first month is $79 instead of $179, and you could win a flight to Paris.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online for $79",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 37
+ },
+ {
+  "id": "l2",
+  "k": "l",
+  "name": "FA-XL2 The Course",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 17",
+  "subject": "20 live French lessons, taught from France",
+  "pre": "A native teacher, a small group, one lesson a week.",
+  "preview": "A native teacher, a small group, one lesson a week.",
+  "eyebrow": "The French Atelier course",
+  "title": "20 live French lessons, from France.",
+  "headline": "20 live French lessons, from France.",
+  "lead": "This is a live class, {{first_name}}, not an app. You speak French with a native teacher from lesson one.",
+  "body": "20 live lessons of 85 minutes, one a week, in a group of 10 to 12. Start for $79 with code XmasParis.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 41
+ },
+ {
+  "id": "l3",
+  "k": "l",
+  "name": "FA-XL3 What You Learn",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 18",
+  "subject": "Order, ask and pay in French",
+  "pre": "What you learn in 20 live lessons of FA Foundation.",
+  "preview": "What you learn in 20 live lessons of FA Foundation.",
+  "eyebrow": "What you learn",
+  "title": "Order, ask and pay in French.",
+  "headline": "Order, ask and pay in French.",
+  "lead": "Every lesson is built on a real moment of life in France, {{first_name}}. A café, a market, a museum.",
+  "body": "In FA Foundation you learn to greet, order, ask for directions and pay. Start for $79 with code XmasParis.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 38
+ },
+ {
+  "id": "l4",
+  "k": "l",
+  "name": "FA-XL4 Teachers",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 19",
+  "subject": "Meet your French teachers",
+  "pre": "Certified native teachers, live from France.",
+  "preview": "Certified native teachers, live from France.",
+  "eyebrow": "Your teachers",
+  "title": "Meet your French teachers.",
+  "headline": "Meet your French teachers.",
+  "lead": "Meet Caitlin, Charline and Philippe, {{first_name}}. Three of the certified native teachers at French Atelier.",
+  "body": "Every class is live from France, in a group of 10 to 12. Your first month is $79 with code XmasParis.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 36
+ },
+ {
+  "id": "l5",
+  "k": "l",
+  "name": "FA-XL5 Your Level",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 20",
+  "subject": "Never studied French? Start here.",
+  "pre": "Four course levels, from your first words to intermediate.",
+  "preview": "Four course levels, from your first words to intermediate.",
+  "eyebrow": "Your level",
+  "title": "New to French? Start from zero.",
+  "headline": "New to French? Start from zero.",
+  "lead": "You do not need any French to begin, {{first_name}}. FA Foundation starts from zero.",
+  "body": "Choose your level when you enroll online. A placement call confirms it before your first class. First month $79 with code XmasParis.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Choose My Level",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 36
+ },
+ {
+  "id": "l6",
+  "k": "l",
+  "name": "FA-XL6 Paris Flight",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 21",
+  "subject": "Enroll in December. You could fly to Paris.",
+  "pre": "Use code XmasParis at checkout and you are entered automatically.",
+  "preview": "Use code XmasParis at checkout and you are entered automatically.",
+  "eyebrow": "Christmas in Paris",
+  "title": "Enroll in December. You could fly to Paris.",
+  "headline": "Enroll in December. You could fly to Paris.",
+  "lead": "Bonjour {{first_name}}, every student who enrolls in December with our Christmas code is entered to win a flight to Paris.",
+  "body": "Enroll online with code XmasParis. Your first month is $79 instead of $179, and your entry is automatic.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online and Enter",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 38
+ },
+ {
+  "id": "l7",
+  "k": "l",
+  "name": "FA-XL7 Guarantee",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 22",
+  "subject": "Start French with a 14-day guarantee",
+  "pre": "Take your first classes. Not for you? A full refund.",
+  "preview": "Take your first classes. Not for you? A full refund.",
+  "eyebrow": "14-day money-back guarantee",
+  "title": "Try your French course for 14 days.",
+  "headline": "Try your French course for 14 days.",
+  "lead": "Take your first live classes, {{first_name}}. If the course is not for you, we refund you in full within 14 days.",
+  "body": "Your first month is $79 with code XmasParis. Then 4 monthly payments of $179.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 35
+ },
+ {
+  "id": "l8",
+  "k": "l",
+  "name": "FA-XL8 Offer Ends",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 23",
+  "subject": "Your $79 first month ends December 25",
+  "pre": "Code XmasParis. Enroll online before the offer closes.",
+  "preview": "Code XmasParis. Enroll online before the offer closes.",
+  "eyebrow": "Ends December 25",
+  "title": "Enroll by December 25 for $79.",
+  "headline": "Enroll by December 25 for $79.",
+  "lead": "Bonjour {{first_name}}, the Christmas offer on French Atelier courses closes on December 25.",
+  "body": "Until then, code XmasParis gives you 55% off your first month of live French lessons, and an entry to win a flight to Paris.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online for $79",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 37
+ },
+ {
+  "id": "l9",
+  "k": "l",
+  "name": "FA-XL9 Last Call",
+  "segment": "FA_Xmas_Leads_Not_Enrolled",
+  "trigger": "Has the lead tag and has not enrolled. Sent on fixed dates.",
+  "timing": "December 24",
+  "subject": "Last call: start French for $79",
+  "pre": "The Christmas offer ends December 25.",
+  "preview": "The Christmas offer ends December 25.",
+  "eyebrow": "Last call",
+  "title": "Last call: start French for $79.",
+  "headline": "Last call: start French for $79.",
+  "lead": "{{first_name}}, this is our last email about the Christmas offer. It ends December 25.",
+  "body": "Enroll online with code XmasParis: 20 live lessons with a native teacher, $79 for your first month, and you could win a flight to Paris.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online for $79",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 39
+ },
+ {
+  "id": "a1-1",
+  "k": "a1",
+  "name": "FA-XA1.1 Course Waiting",
+  "segment": "FA_Abandoned_Cart_Name_Details",
+  "trigger": "Tag is added when the contact submits name details on screen 1. Send if there is no payment after 1 hour.",
+  "timing": "1 hour after abandonment",
+  "subject": "Finish enrolling in your French course",
+  "pre": "Finish enrolling this December and your first month is $79.",
+  "preview": "Finish enrolling this December and your first month is $79.",
+  "eyebrow": "Christmas at French Atelier",
+  "title": "Finish enrolling in your French course.",
+  "headline": "Finish enrolling in your French course.",
+  "lead": "Bonjour {{first_name}}, you started enrolling in a live French course. Your details are saved.",
+  "body": "20 live lessons with a native teacher, in a group of 10 to 12. Finish with code XmasParis and your first month is $79 instead of $179.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Finish Enrolling Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 41
+ },
+ {
+  "id": "a1-2",
+  "k": "a1",
+  "name": "FA-XA1.2 The Course",
+  "segment": "FA_Abandoned_Cart_Name_Details",
+  "trigger": "Tag is added when the contact submits name details on screen 1. Send if there is no payment after 1 hour.",
+  "timing": "24 hours after abandonment",
+  "subject": "Inside your live French Atelier class",
+  "pre": "20 live lessons with a native teacher, in a small group.",
+  "preview": "20 live lessons with a native teacher, in a small group.",
+  "eyebrow": "The French Atelier course",
+  "title": "Learn French live. Finish enrolling.",
+  "headline": "Learn French live. Finish enrolling.",
+  "lead": "This is a real class, {{first_name}}. A native teacher, live from France, and a small group that speaks from lesson one.",
+  "body": "20 live lessons of 85 minutes, one a week. Start this December for $79 with code XmasParis.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 38
+ },
+ {
+  "id": "a1-3",
+  "k": "a1",
+  "name": "FA-XA1.3 Offer Ends",
+  "segment": "FA_Abandoned_Cart_Name_Details",
+  "trigger": "Tag is added when the contact submits name details on screen 1. Send if there is no payment after 1 hour.",
+  "timing": "48 hours after abandonment",
+  "subject": "Finish enrolling before December 25 for $79",
+  "pre": "$79 instead of $179 for your first month of live French.",
+  "preview": "$79 instead of $179 for your first month of live French.",
+  "eyebrow": "Ends December 25",
+  "title": "Finish enrolling by December 25 for $79.",
+  "headline": "Finish enrolling by December 25 for $79.",
+  "lead": "Bonjour {{first_name}}, the Christmas offer on your French course ends on December 25.",
+  "body": "Enroll with code XmasParis and your first month is 55% off: live lessons with a native teacher, one a week. You could also win a flight to Paris.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online for $79",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 41
+ },
+ {
+  "id": "a2-1",
+  "k": "a2",
+  "name": "FA-XA2.1 Level Saved",
+  "segment": "FA_Abandoned_Cart_Course_Details",
+  "trigger": "Tag is added when the contact confirms the course level on screen 2. Send if there is no payment after 45 minutes.",
+  "timing": "45 minutes after abandonment",
+  "subject": "{{first_name}}, your course level is saved",
+  "pre": "One step left: payment. Your first month is $79.",
+  "preview": "One step left: payment. Your first month is $79.",
+  "eyebrow": "Your enrollment",
+  "title": "Your level is saved. Complete your enrollment.",
+  "headline": "Your level is saved. Complete your enrollment.",
+  "lead": "Bonjour {{first_name}}, you picked your French course level. We saved it for you.",
+  "body": "Complete your enrollment with code XmasParis. You pay $79 today, 55% off your first month.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Finish Enrolling Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 28
+ },
+ {
+  "id": "a2-2",
+  "k": "a2",
+  "name": "FA-XA2.2 What You Get",
+  "segment": "FA_Abandoned_Cart_Course_Details",
+  "trigger": "Tag is added when the contact confirms the course level on screen 2. Send if there is no payment after 45 minutes.",
+  "timing": "24 hours after abandonment",
+  "subject": "What your French course includes",
+  "pre": "20 live lessons, a native teacher, a certificate by Acadomia.",
+  "preview": "20 live lessons, a native teacher, a certificate by Acadomia.",
+  "eyebrow": "Inside your course",
+  "title": "Enroll in 20 live lessons at your level.",
+  "headline": "Enroll in 20 live lessons at your level.",
+  "lead": "Here is what you enroll in, {{first_name}}, at the level you chose.",
+  "body": "A certified native teacher, live from France. A group of 10 to 12. Every lesson recorded. A CEFR certificate by Acadomia at the end.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 36
+ },
+ {
+  "id": "a2-3",
+  "k": "a2",
+  "name": "FA-XA2.3 Paris",
+  "segment": "FA_Abandoned_Cart_Course_Details",
+  "trigger": "Tag is added when the contact confirms the course level on screen 2. Send if there is no payment after 45 minutes.",
+  "timing": "48 hours after abandonment",
+  "subject": "Your level is saved, and you could fly to Paris",
+  "pre": "Enroll with code XmasParis to enter. Your level is still saved.",
+  "preview": "Enroll with code XmasParis to enter. Your level is still saved.",
+  "eyebrow": "Christmas in Paris",
+  "title": "Complete your enrollment. You could fly to Paris.",
+  "headline": "Complete your enrollment. You could fly to Paris.",
+  "lead": "Bonjour {{first_name}}, your level is still saved, and December brings one more reason to finish.",
+  "body": "Enroll with code XmasParis before December 25. You get 55% off your first month and an automatic entry to win a flight to Paris.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Enroll Online and Enter",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 39
+ },
+ {
+  "id": "a3-1",
+  "k": "a3",
+  "name": "FA-XA3.1 Payment Left",
+  "segment": "FA_Abandoned_Cart_No_Payment",
+  "trigger": "Tag is added on the payment screen. Send if there is no payment after 30 minutes.",
+  "timing": "30 minutes after abandonment",
+  "subject": "Complete your payment to start French",
+  "pre": "Only payment is left. $79 today with your Christmas code.",
+  "preview": "Only payment is left. $79 today with your Christmas code.",
+  "eyebrow": "Almost enrolled",
+  "title": "Complete your payment. $79 today.",
+  "headline": "Complete your payment. $79 today.",
+  "lead": "Bonjour {{first_name}}, your French course and your level are saved. Payment is the last step.",
+  "body": "It takes under a minute. With code XmasParis you pay $79 today instead of $179.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Complete My Payment",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 30
+ },
+ {
+  "id": "a3-2",
+  "k": "a3",
+  "name": "FA-XA3.2 Guarantee",
+  "segment": "FA_Abandoned_Cart_No_Payment",
+  "trigger": "Tag is added on the payment screen. Send if there is no payment after 30 minutes.",
+  "timing": "24 hours after abandonment",
+  "subject": "Complete your payment with a 14-day guarantee",
+  "pre": "Not for you? A full refund within 14 days.",
+  "preview": "Not for you? A full refund within 14 days.",
+  "eyebrow": "14-day money-back guarantee",
+  "title": "Complete your payment. 14-day guarantee.",
+  "headline": "Complete your payment. 14-day guarantee.",
+  "lead": "Take your first classes, {{first_name}}. If the course is not for you, we refund you in full within 14 days.",
+  "body": "Your first month is $79 with code XmasParis. Your place at your chosen level is still saved.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Complete My Payment",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 37
+ },
+ {
+  "id": "a3-3",
+  "k": "a3",
+  "name": "FA-XA3.3 Last Reminder",
+  "segment": "FA_Abandoned_Cart_No_Payment",
+  "trigger": "Tag is added on the payment screen. Send if there is no payment after 30 minutes.",
+  "timing": "48 hours after abandonment",
+  "subject": "Last reminder: complete your payment",
+  "pre": "$79 today with code XmasParis. Your level is saved.",
+  "preview": "$79 today with code XmasParis. Your level is saved.",
+  "eyebrow": "Ends December 25",
+  "title": "Last reminder: complete your payment.",
+  "headline": "Last reminder: complete your payment.",
+  "lead": "Bonjour {{first_name}}, this is our last reminder about your saved enrollment.",
+  "body": "Pay $79 today with code XmasParis and start your 20 live French lessons. You could also win a flight to Paris.",
+  "box_header": "Your Christmas offer",
+  "box_rows": [
+   [
+    "Offer",
+    "$79 first month, 55% off $179"
+   ],
+   [
+    "Code",
+    "XmasParis"
+   ],
+   [
+    "Then",
+    "4 monthly payments of $179, $795 in total"
+   ],
+   [
+    "Guarantee",
+    "14-day money-back"
+   ],
+   [
+    "Ends",
+    "December 25"
+   ]
+  ],
+  "cta": "Complete My Payment",
+  "url": "{{checkout_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 32
+ },
+ {
+  "id": "b1",
+  "k": "b",
+  "name": "FA-XB1 Welcome",
+  "segment": "FA_Xmas_Enrolled_Online",
+  "trigger": "Payment received online in December with the Christmas code.",
+  "timing": "Right after payment",
+  "subject": "Bienvenue {{first_name}}, you are enrolled",
+  "pre": "Your place in a live French course is confirmed. Here is what comes next.",
+  "preview": "Your place in a live French course is confirmed. Here is what comes next.",
+  "eyebrow": "Enrollment confirmed",
+  "title": "Bienvenue. You are enrolled.",
+  "headline": "Bienvenue. You are enrolled.",
+  "lead": "Bienvenue {{first_name}}. Your place in a live French Atelier course is confirmed.",
+  "body": "Next, a placement call confirms your level. Then your live classes begin, one a week, with a native teacher.",
+  "box_header": "Your French course",
+  "box_rows": [
+   [
+    "Format",
+    "Live online, taught from France"
+   ],
+   [
+    "Lessons",
+    "20 lessons of 85 minutes"
+   ],
+   [
+    "Group",
+    "10 to 12 learners"
+   ],
+   [
+    "Between classes",
+    "Julien, your 24/7 AI tutor"
+   ],
+   [
+    "Certificate",
+    "CEFR certificate by Acadomia"
+   ]
+  ],
+  "cta": "Open My Student Space",
+  "url": "{{student_space_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 31
+ },
+ {
+  "id": "b2",
+  "k": "b",
+  "name": "FA-XB2 Paris Entry",
+  "segment": "FA_Xmas_Enrolled_Online",
+  "trigger": "Payment received online in December with the Christmas code.",
+  "timing": "1 day after payment",
+  "subject": "You are entered to win a flight to Paris",
+  "pre": "You enrolled in December with code XmasParis. Nothing more to do.",
+  "preview": "You enrolled in December with code XmasParis. Nothing more to do.",
+  "eyebrow": "Christmas in Paris",
+  "title": "You are in the Paris flight giveaway.",
+  "headline": "You are in the Paris flight giveaway.",
+  "lead": "{{first_name}}, you enrolled in December with our Christmas code. You are entered to win a flight to Paris.",
+  "body": "There is nothing more to do. We will contact the winner directly.",
+  "box_header": "Your Paris giveaway entry",
+  "box_rows": [
+   [
+    "Prize",
+    "A flight to Paris"
+   ],
+   [
+    "Your entry",
+    "Automatic"
+   ],
+   [
+    "Code used",
+    "XmasParis"
+   ],
+   [
+    "Enrolled",
+    "December"
+   ],
+   [
+    "Winner",
+    "Contacted directly"
+   ]
+  ],
+  "cta": "Read the Giveaway Terms",
+  "url": "{{giveaway_terms_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 30
+ },
+ {
+  "id": "b3",
+  "k": "b",
+  "name": "FA-XB3 Julien",
+  "segment": "FA_Xmas_Enrolled_Online",
+  "trigger": "Payment received online in December with the Christmas code.",
+  "timing": "3 days after payment",
+  "subject": "Meet Julien, your French tutor between classes",
+  "pre": "Practice with Julien, your AI tutor, 24/7. Every lesson is recorded.",
+  "preview": "Practice with Julien, your AI tutor, 24/7. Every lesson is recorded.",
+  "eyebrow": "Between your classes",
+  "title": "Practice French with Julien, 24/7.",
+  "headline": "Practice French with Julien, 24/7.",
+  "lead": "Between live classes, {{first_name}}, you practice with Julien, your AI French tutor. He is available 24/7.",
+  "body": "Every live lesson is recorded, so you can watch it again whenever you like.",
+  "box_header": "Your French course",
+  "box_rows": [
+   [
+    "Format",
+    "Live online, taught from France"
+   ],
+   [
+    "Lessons",
+    "20 lessons of 85 minutes"
+   ],
+   [
+    "Group",
+    "10 to 12 learners"
+   ],
+   [
+    "Between classes",
+    "Julien, your 24/7 AI tutor"
+   ],
+   [
+    "Certificate",
+    "CEFR certificate by Acadomia"
+   ]
+  ],
+  "cta": "Open My Student Space",
+  "url": "{{student_space_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 30
+ },
+ {
+  "id": "g1",
+  "k": "g",
+  "name": "FA-XG1 Enter Paris",
+  "segment": "FA_Enrolled_December_No_Code",
+  "trigger": "Enrolled in December, no Christmas code on the order.",
+  "timing": "December 16",
+  "subject": "You could win a flight to Paris. Enter now.",
+  "pre": "Send us four details to enter. It takes a minute.",
+  "preview": "Send us four details to enter. It takes a minute.",
+  "eyebrow": "Christmas in Paris",
+  "title": "Enter the Paris flight giveaway.",
+  "headline": "Enter the Paris flight giveaway.",
+  "lead": "Bonjour {{first_name}}, you enrolled in a French Atelier course this December, so you can enter our Paris giveaway.",
+  "body": "Send your name, email, phone and enrollment date on our Christmas page. It takes a minute.",
+  "box_header": "Paris giveaway",
+  "box_rows": [
+   [
+    "Prize",
+    "A flight to Paris"
+   ],
+   [
+    "For",
+    "Students who enrolled in December"
+   ],
+   [
+    "Send",
+    "Name, email, phone, enrollment date"
+   ],
+   [
+    "Where",
+    "Our Christmas page"
+   ],
+   [
+    "Terms",
+    "Giveaway terms apply"
+   ]
+  ],
+  "cta": "Enter the Paris Giveaway",
+  "url": "{{giveaway_entry_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 34
+ },
+ {
+  "id": "g2",
+  "k": "g",
+  "name": "FA-XG2 Entry Reminder",
+  "segment": "FA_Enrolled_December_No_Code",
+  "trigger": "Enrolled in December, no Christmas code on the order.",
+  "timing": "December 22",
+  "subject": "Have you entered the Paris flight giveaway?",
+  "pre": "December students at French Atelier can enter in a minute.",
+  "preview": "December students at French Atelier can enter in a minute.",
+  "eyebrow": "Reminder",
+  "title": "Reminder: enter the Paris flight giveaway.",
+  "headline": "Reminder: enter the Paris flight giveaway.",
+  "lead": "{{first_name}}, French Atelier students who enrolled in December could win a flight to Paris.",
+  "body": "To enter, send us your name, email, phone and enrollment date on our Christmas page.",
+  "box_header": "Paris giveaway",
+  "box_rows": [
+   [
+    "Prize",
+    "A flight to Paris"
+   ],
+   [
+    "For",
+    "Students who enrolled in December"
+   ],
+   [
+    "Send",
+    "Name, email, phone, enrollment date"
+   ],
+   [
+    "Where",
+    "Our Christmas page"
+   ],
+   [
+    "Terms",
+    "Giveaway terms apply"
+   ]
+  ],
+  "cta": "Enter the Paris Giveaway",
+  "url": "{{giveaway_entry_url}}",
+  "signoff": "À bientôt, The French Atelier team",
+  "words": 29
+ }
+]

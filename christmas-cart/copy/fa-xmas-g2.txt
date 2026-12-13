@@ -1,0 +1,33 @@
+Email: FA-XG2 Entry Reminder
+Segment: FA_Enrolled_December_No_Code
+Trigger: Enrolled in December, no Christmas code on the order.
+Send: December 22
+Subject Line: Have you entered the Paris flight giveaway?
+Subject characters: 43
+Email Preview Line: December students at French Atelier can enter in a minute.
+Preview characters: 58
+Header Eyebrow: Reminder
+Header Text: Reminder: enter the Paris flight giveaway.
+Header characters: 42
+CTA Button: Enter the Paris Giveaway
+CTA characters: 24
+CTA URL: {{giveaway_entry_url}}
+Body word count: 29
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-g2_banner_1200x700.jpg
+
+{{first_name}}, French Atelier students who enrolled in December could win a flight to Paris.
+
+To enter, send us your name, email, phone and enrollment date on our Christmas page.
+
+Paris giveaway
+Prize: A flight to Paris
+For: Students who enrolled in December
+Send: Name, email, phone, enrollment date
+Where: Our Christmas page
+Terms: Giveaway terms apply
+
+For students who enrolled in December.
+
+À bientôt,
+The French Atelier team
+Giveaway terms apply.

@@ -1,0 +1,33 @@
+Email: FA-XL5 Your Level
+Segment: FA_Xmas_Leads_Not_Enrolled
+Trigger: Has the lead tag and has not enrolled. Sent on fixed dates.
+Send: December 20
+Subject Line: Never studied French? Start here.
+Subject characters: 33
+Email Preview Line: Four course levels, from your first words to intermediate.
+Preview characters: 58
+Header Eyebrow: Your level
+Header Text: New to French? Start from zero.
+Header characters: 31
+CTA Button: Choose My Level
+CTA characters: 15
+CTA URL: {{checkout_url}}
+Body word count: 36
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-l5_banner_1200x700.jpg
+
+You do not need any French to begin, {{first_name}}. FA Foundation starts from zero.
+
+Choose your level when you enroll online. A placement call confirms it before your first class. First month $79 with code XmasParis.
+
+Your Christmas offer
+Offer: $79 first month, 55% off $179
+Code: XmasParis
+Then: 4 monthly payments of $179, $795 in total
+Guarantee: 14-day money-back
+Ends: December 25
+
+Enroll online in minutes.
+
+À bientôt,
+The French Atelier team
+Code XmasParis gives 55% off your first month at checkout. Offer ends December 25.

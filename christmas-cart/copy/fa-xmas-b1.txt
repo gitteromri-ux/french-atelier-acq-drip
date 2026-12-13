@@ -1,0 +1,32 @@
+Email: FA-XB1 Welcome
+Segment: FA_Xmas_Enrolled_Online
+Trigger: Payment received online in December with the Christmas code.
+Send: Right after payment
+Subject Line: Bienvenue {{first_name}}, you are enrolled
+Subject characters: 42
+Email Preview Line: Your place in a live French course is confirmed. Here is what comes next.
+Preview characters: 73
+Header Eyebrow: Enrollment confirmed
+Header Text: Bienvenue. You are enrolled.
+Header characters: 28
+CTA Button: Open My Student Space
+CTA characters: 21
+CTA URL: {{student_space_url}}
+Body word count: 31
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-b1_banner_1200x700.jpg
+
+Bienvenue {{first_name}}. Your place in a live French Atelier course is confirmed.
+
+Next, a placement call confirms your level. Then your live classes begin, one a week, with a native teacher.
+
+Your French course
+Format: Live online, taught from France
+Lessons: 20 lessons of 85 minutes
+Group: 10 to 12 learners
+Between classes: Julien, your 24/7 AI tutor
+Certificate: CEFR certificate by Acadomia
+
+Live French classes, taught from France.
+
+À bientôt,
+The French Atelier team

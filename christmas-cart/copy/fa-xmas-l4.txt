@@ -1,0 +1,33 @@
+Email: FA-XL4 Teachers
+Segment: FA_Xmas_Leads_Not_Enrolled
+Trigger: Has the lead tag and has not enrolled. Sent on fixed dates.
+Send: December 19
+Subject Line: Meet your French teachers
+Subject characters: 25
+Email Preview Line: Certified native teachers, live from France.
+Preview characters: 44
+Header Eyebrow: Your teachers
+Header Text: Meet your French teachers.
+Header characters: 26
+CTA Button: Enroll Online
+CTA characters: 13
+CTA URL: {{checkout_url}}
+Body word count: 36
+Hero image: https://gitteromri-ux.github.io/french-atelier-acq-drip/christmas-cart/images/fa-xmas-l4_banner_1200x700.jpg
+
+Meet Caitlin, Charline and Philippe, {{first_name}}. Three of the certified native teachers at French Atelier.
+
+Every class is live from France, in a group of 10 to 12. Your first month is $79 with code XmasParis.
+
+Your Christmas offer
+Offer: $79 first month, 55% off $179
+Code: XmasParis
+Then: 4 monthly payments of $179, $795 in total
+Guarantee: 14-day money-back
+Ends: December 25
+
+Enroll online in minutes.
+
+À bientôt,
+The French Atelier team
+Code XmasParis gives 55% off your first month at checkout. Offer ends December 25.
