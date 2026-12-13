@@ -72,6 +72,17 @@
   .footer-links span{opacity:.4}
   .footer-legal{margin-top:16px;font-size:12.5px;line-height:1.7;color:rgba(245,239,229,.6)}
   .footer-legal a{color:rgba(245,239,229,.7)}
+  .pband{position:relative;overflow:hidden;background:var(--navy);margin:0 0 34px;box-shadow:0 14px 34px rgba(11,19,64,.16)}
+  .pband img{display:block;width:100%;height:230px;object-fit:cover;object-position:50% 40%}
+  .pband-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:18px 34px;background:linear-gradient(180deg,rgba(8,14,51,.62),rgba(8,14,51,.88));color:var(--ivory)}
+  .pband-eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px}
+  .pband h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;line-height:1.12;font-weight:600;margin-bottom:10px}
+  .pband p{font-size:15.5px;line-height:1.5;color:rgba(245,239,229,.92);max-width:470px}
+  .pband strong{color:var(--gold-soft);font-weight:600}
+  .pband a{color:var(--ivory);text-decoration:underline;white-space:nowrap}
+  .checks{list-style:none;display:inline-block;text-align:left;margin:2px auto 0}
+  .checks li{position:relative;padding:6px 0 6px 28px;font-size:16.5px;line-height:1.45;color:var(--ink)}
+  .checks li:before{content:"";position:absolute;left:3px;top:11px;width:6px;height:11px;border-right:2px solid var(--gold-muted);border-bottom:2px solid var(--gold-muted);transform:rotate(45deg)}
   .rows{list-style:none;text-align:left;border-top:1px solid rgba(11,19,64,.1);margin-bottom:18px}
   .rows li{display:flex;gap:18px;align-items:baseline;padding:14px 4px;border-bottom:1px solid rgba(11,19,64,.1);font-size:16.5px;line-height:1.45}
   .rows b{flex:0 0 190px;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.15;font-weight:600;color:var(--navy)}
@@ -99,6 +110,7 @@
     .facts b{font-size:32px}
     .facts span{font-size:13px}
     .rows b{flex-basis:128px;font-size:20px}.rows li{gap:12px;font-size:15.5px}.facts.names b{font-size:23px}
+    .pband img{height:270px}.pband-in{padding:16px 18px}.pband h2{font-size:26px}.pband p{font-size:14.5px}
   }
 
 </style>
@@ -127,6 +139,7 @@
       <ul class="rows"><li><b>1. Open</b><span>our Christmas page.</span></li><li><b>2. Send</b><span>your name, email, phone and enrollment date.</span></li><li><b>3. Done</b><span>You are entered.</span></li></ul><a class="terms" href="{{giveaway_terms_url}}">Giveaway terms apply</a>
     </div>
   </section>
+  
   <div class="cta-wrap"><a class="cta" href="{{giveaway_entry_url}}">Enter the Paris Giveaway</a></div>
   <p class="cta-meta">For students who enrolled in a French Atelier course in December. Giveaway terms apply.</p>
   <div class="signoff"><em>À bientôt,</em><br/>The French Atelier team</div>

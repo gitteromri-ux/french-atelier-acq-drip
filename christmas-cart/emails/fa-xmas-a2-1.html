@@ -72,6 +72,17 @@
   .footer-links span{opacity:.4}
   .footer-legal{margin-top:16px;font-size:12.5px;line-height:1.7;color:rgba(245,239,229,.6)}
   .footer-legal a{color:rgba(245,239,229,.7)}
+  .pband{position:relative;overflow:hidden;background:var(--navy);margin:0 0 34px;box-shadow:0 14px 34px rgba(11,19,64,.16)}
+  .pband img{display:block;width:100%;height:230px;object-fit:cover;object-position:50% 40%}
+  .pband-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:18px 34px;background:linear-gradient(180deg,rgba(8,14,51,.62),rgba(8,14,51,.88));color:var(--ivory)}
+  .pband-eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px}
+  .pband h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;line-height:1.12;font-weight:600;margin-bottom:10px}
+  .pband p{font-size:15.5px;line-height:1.5;color:rgba(245,239,229,.92);max-width:470px}
+  .pband strong{color:var(--gold-soft);font-weight:600}
+  .pband a{color:var(--ivory);text-decoration:underline;white-space:nowrap}
+  .checks{list-style:none;display:inline-block;text-align:left;margin:2px auto 0}
+  .checks li{position:relative;padding:6px 0 6px 28px;font-size:16.5px;line-height:1.45;color:var(--ink)}
+  .checks li:before{content:"";position:absolute;left:3px;top:11px;width:6px;height:11px;border-right:2px solid var(--gold-muted);border-bottom:2px solid var(--gold-muted);transform:rotate(45deg)}
   .rows{list-style:none;text-align:left;border-top:1px solid rgba(11,19,64,.1);margin-bottom:18px}
   .rows li{display:flex;gap:18px;align-items:baseline;padding:14px 4px;border-bottom:1px solid rgba(11,19,64,.1);font-size:16.5px;line-height:1.45}
   .rows b{flex:0 0 190px;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.15;font-weight:600;color:var(--navy)}
@@ -99,6 +110,7 @@
     .facts b{font-size:32px}
     .facts span{font-size:13px}
     .rows b{flex-basis:128px;font-size:20px}.rows li{gap:12px;font-size:15.5px}.facts.names b{font-size:23px}
+    .pband img{height:270px}.pband-in{padding:16px 18px}.pband h2{font-size:26px}.pband p{font-size:14.5px}
   }
 
 </style>
@@ -119,7 +131,15 @@
   <p class="lead">Bonjour {{first_name}}, you picked your French course level. We saved it for you.</p>
   <p class="body">Complete your enrollment with code <strong>XmasParis</strong>. You pay <strong>$79 today</strong>, 55% off your first month.</p>
   <div class="cta-wrap"><a class="cta" href="{{checkout_url}}">Finish Enrolling Online</a></div>
-  <section class="offer" aria-label="Christmas offer">
+  <section class="course">
+    <img src="../images/course-live-class_1200x490.jpg" alt="A live French Atelier class on Zoom with a teacher and a small group" width="1200" height="490" />
+    <div class="course-body">
+      <div class="course-eyebrow">Your course</div>
+      <h2>A live French course, taught from France.</h2>
+      <div class="facts"><div><b>20</b><span>live lessons</span></div><div><b>85</b><span>minutes each</span></div><div><b>10–12</b><span>learners per group</span></div></div>
+      <ul class="checks"><li>A certified native teacher, live from France</li><li>Every lesson recorded, to watch again</li><li>Julien, your 24/7 AI French tutor</li><li>CEFR certificate by Acadomia</li></ul>
+    </div>
+  </section><section class="offer" aria-label="Christmas offer">
     <div class="offer-eyebrow">Christmas offer · French course</div>
     <div class="offer-price"><span class="now">$79</span><span class="was"><s>$179</s><b>55% off</b><i>your first month</i></span></div>
     <div class="offer-code"><span>Your code</span><strong>XmasParis</strong></div>
@@ -128,14 +148,10 @@
       <li>14-day money-back guarantee.</li>
       <li>You could win a flight to Paris.</li>
     </ul>
-  </section><section class="course">
-    <img src="../images/course-live-class_1200x490.jpg" alt="A live French Atelier class on Zoom with a teacher and a small group" width="1200" height="490" />
-    <div class="course-body">
-      <div class="course-eyebrow">Your course</div>
-      <h2>A live French course, taught from France.</h2>
-      <div class="facts"><div><b>20</b><span>live lessons</span></div><div><b>85</b><span>minutes each</span></div><div><b>10–12</b><span>learners per group</span></div></div>
-      <p>Certified native teachers. Every lesson recorded. CEFR certificate by Acadomia.</p>
-    </div>
+  </section>
+  <section class="pband">
+    <img src="../images/paris-vendome_1200x420.jpg" alt="Place Vendôme in Paris, lit for Christmas" width="1200" height="420" />
+    <div class="pband-in"><div class="pband-eyebrow">Also this December</div><h2>You could win a flight to Paris.</h2><p>Enroll in December with code <strong>XmasParis</strong>. You are entered automatically. <a href="{{giveaway_terms_url}}">Giveaway terms apply</a></p></div>
   </section>
   <div class="cta-wrap"><a class="cta" href="{{checkout_url}}">Finish Enrolling Online</a></div>
   <p class="cta-meta">Enroll online in minutes. Enter code XmasParis at checkout. Offer ends December 25.</p>
